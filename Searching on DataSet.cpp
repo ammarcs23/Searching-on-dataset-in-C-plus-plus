@@ -1,4 +1,4 @@
-#include<iostream>
+7#include<iostream>
 #include<fstream>
 using namespace std;
 class Search
@@ -97,3 +97,7 @@ int main()
 	cout<<"-------Interpolation Search-------"<<endl;
 	s.Interpolation_Search();
 }
+
+
+
+/* Before running this code make sure your path is correctly assigned*/
